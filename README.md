@@ -39,7 +39,7 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,nodejs,postgres,supabase,vercel,git" alt="Tech icons" />
-</p>p>
+</p>
 
 **AI & automation:** AI agents · tool calling · MCP · n8n · webhooks  
 **Engineering:** TypeScript · JavaScript · Next.js · React · Node.js  
@@ -48,31 +48,3 @@
 ---
 
 💬 Open to remote roles and projects in **AI agents & automation**.
-</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
